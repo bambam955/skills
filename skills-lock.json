@@ -1,66 +1,50 @@
 {
   "version": 1,
   "skills": {
-    "conventional-commit": {
-      "source": "marcelorodrigo/agent-skills",
-      "sourceType": "github",
-      "skillPath": "skills/conventional-commit/SKILL.md",
-      "computedHash": "c09073f3bb5141fcefa8347051035c23ac2a87774ac3b1dec2a2afa583820dcf"
-    },
     "discuss-design": {
-      "source": "./skills/workflow/discuss-design",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "71788eb100b68dddd73b245636653537daa17a90d9abc1f5cfc8fde8c74e9190"
+      "computedHash": "3a0b3e342b00c63eac1f6b502c9182a7057b6bbb48d0c2d92549959f39cb8fc9"
     },
-    "gitlab-babysit-mr": {
-      "source": "git@gitlab.com:gitlab-org/ai/skills.git",
-      "sourceType": "git",
-      "skillPath": "skills/gitlab-babysit-mr/SKILL.md",
-      "computedHash": "568d4342431aff9cf0ee06be77d4aeb96b6c8eb97d18e7ddf4ee7485013f0cfc"
-    },
-    "gitlab-mr": {
-      "source": "./skills/workflow/gitlab-mr",
+    "gather-issue-context": {
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "5544535643f728bee811c08e84251c6e2da023ca333ec14321c317e204812531"
+      "computedHash": "aba293092e07ee12b548ce1f412f75bbe71e550dabea2b9b078bb55827370972"
     },
-    "glab": {
-      "source": "git@gitlab.com:gitlab-org/ai/skills.git",
-      "sourceType": "git",
-      "skillPath": "skills/glab/SKILL.md",
-      "computedHash": "b9c16f0784a1318003d88c1109ba041c769de90333fa40050e914309332518e8"
-    },
-    "glab-glql": {
-      "source": "git@gitlab.com:gitlab-org/ai/skills.git",
-      "sourceType": "git",
-      "skillPath": "skills/glab-glql/SKILL.md",
-      "computedHash": "21694fa5c162084411afbe727552b2338ff5810e502644f772afa50c5f7876be"
-    },
-    "handoff": {
-      "source": "./skills/workflow/handoff",
+    "gitlab-merge-requests": {
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "f37bcded710f31dc9403e3ea283381ee7029ecc640f739e8a96ccecfba9f52fa"
+      "computedHash": "028961169e9b06e5b9abb6c698fcc86598f9d0e92983d5be9c53f9cf92fb9c28"
     },
-    "implement-github-issue": {
-      "source": "./skills/workflow/implement-github-issue",
+    "handle-new-todos": {
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "6fb35c99744e8def68cf882c3fb035533bb6a25a44c77424fb2c0b82e126f54c"
+      "computedHash": "bb04a1e3e584e746a82fb72ffa9aa9f653f52db7e81e8c7e66a4105a400d2203"
     },
-    "implement-gitlab-issue": {
-      "source": "./skills/workflow/implement-gitlab-issue",
+    "periodic-project-review": {
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "fd3d0f7f84baf4e074fc704f519421c75fa9298d13deea86792c0042f55d940e"
+      "computedHash": "e382df5359d1aab141ea365b2e10be8d8f9ac125920938810f2ea22a4a030f69"
     },
-    "opencode-refine": {
-      "source": "git@gitlab.com:gitlab-org/ai/skills.git",
-      "sourceType": "git",
-      "skillPath": "skills/opencode-refine/SKILL.md",
-      "computedHash": "b62a66e7c271c7be6b076378238b5f835c6ec1fc0bd0048ab7a1c44e459f0749"
+    "reflect": {
+      "source": "./skills",
+      "sourceType": "local",
+      "computedHash": "35f9af25738b8dc4f628ecb85e438338b94622c58e387127b36ec06b97fea1df"
     },
-    "opensource-guide-coach": {
-      "source": "xixu-me/skills",
-      "sourceType": "github",
-      "skillPath": "skills/opensource-guide-coach/SKILL.md",
-      "computedHash": "71ed130d355df51a91940a28c313d09930876c3d70974fbb255a970c6a4dcbcc"
+    "update-ci-component-dependencies": {
+      "source": "./skills",
+      "sourceType": "local",
+      "computedHash": "67d65f33d2ea9167c45d34c25616419218ef1baf5affa9acb2965cd98e22d14e"
+    },
+    "use-modern-go": {
+      "source": "./skills",
+      "sourceType": "local",
+      "computedHash": "87ac5bc30739a86f1ea93f9cc7e1f49c8cd571ad3f0d246f3759a10aacbd6b60"
+    },
+    "writing-unit-tests": {
+      "source": "./skills",
+      "sourceType": "local",
+      "computedHash": "3b4c02310b20bc0903aec399a949ec57b6a84ed9020ccca3c078d75a66a68747"
     }
   }
 }

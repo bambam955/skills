@@ -5,12 +5,12 @@
     {
       "title": "GitLab",
       "description": "Skills for working seamlessly inside GitLab.",
-      "skills": ["gitlab-mr"]
+      "skills": ["gitlab-merge-requests"]
     },
     {
       "title": "Design",
       "description": "Skills for efficiently creating plans before implementing.",
-      "skills": ["discuss-design", "handoff"]
+      "skills": ["discuss-design"]
     }
   ]
 }

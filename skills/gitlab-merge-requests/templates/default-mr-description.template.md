@@ -1,3 +1,7 @@
+# Default MR description template
+
+<!-- Copy from Summary onward, not this title. -->
+
 ## Summary
 
 <!--
@@ -11,19 +15,13 @@ followed by a bulleted list of key code changes.
 <!--
 Include a checklist for testing.
 If manual testing is required, give reviewers a step-by-step checklist to go through.
-If all testing is handled in CI, just put `- [ ] CI passes`.
-If no testing is required, omit this section.
+If no manual testing is required, omit this section.
 -->
 
 ## Review
 
-- [ ] All tests passed
-- [ ] Code looks good
-- [ ] No concerns
+<!-- Include only actionable review tasks relevant to the diff. Omit this section if none apply. -->
 
 ---
 
-<!-- Link to related issues. -->
-
-Closes:
-<br />Refs:
+<!-- Link to related issues with `Relates to #<issue-iid>`. -->
