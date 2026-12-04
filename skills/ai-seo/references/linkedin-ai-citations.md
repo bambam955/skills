@@ -120,12 +120,12 @@ A `noindex` in either place for a crawler means that engine's index likely won't
 
 All dated; most are vendor studies running their own trackers, so none is fully neutral.
 
-- Profound, LinkedIn as most-cited domain for professional queries (Mar 2026): https://www.tryprofound.com/blog/linkedin-is-the-most-cited-domain-for-professional-queries-in-ai-search
-- Semrush, LinkedIn AI visibility study, 325K prompts (Mar 2026): https://www.semrush.com/blog/linkedin-ai-visibility-study/
-- OtterlyAI, LinkedIn AI search citations study, 1.31M citations (Jun 2026): https://otterly.ai/blog/linkedin-ai-search-citations-study/
-- Cloro, LinkedIn articles vs posts (Aug–Sep 2026): https://cloro.dev/blog/linkedin-articles-vs-posts/
-- Goodie, social media AI citations study (Sep 2026): https://higoodie.com/blog/social-media-ai-citations-study-2026/
-- Scrunch, LinkedIn posts and ChatGPT citations (May 2026): https://scrunch.com/blog/linkedin-posts-robots-cant-resist-what-data-says-about-chatgpt-citations
-- Mid-August 2026 ChatGPT source shift (Promptwatch, Petra Labs): https://somethinginc.com/blog/chatgpt-citation-sources-docs-replaced-reddit/
+- Profound, LinkedIn as most-cited domain for professional queries (Mar 2026): <https://www.tryprofound.com/blog/linkedin-is-the-most-cited-domain-for-professional-queries-in-ai-search>
+- Semrush, LinkedIn AI visibility study, 325K prompts (Mar 2026): <https://www.semrush.com/blog/linkedin-ai-visibility-study/>
+- OtterlyAI, LinkedIn AI search citations study, 1.31M citations (Jun 2026): <https://otterly.ai/blog/linkedin-ai-search-citations-study/>
+- Cloro, LinkedIn articles vs posts (Aug–Sep 2026): <https://cloro.dev/blog/linkedin-articles-vs-posts/>
+- Goodie, social media AI citations study (Sep 2026): <https://higoodie.com/blog/social-media-ai-citations-study-2026/>
+- Scrunch, LinkedIn posts and ChatGPT citations (May 2026): <https://scrunch.com/blog/linkedin-posts-robots-cant-resist-what-data-says-about-chatgpt-citations>
+- Mid-August 2026 ChatGPT source shift (Promptwatch, Petra Labs): <https://somethinginc.com/blog/chatgpt-citation-sources-docs-replaced-reddit/>
 - Ahrefs AI responses data by URL path, pulled 2026-10-02 (directional; the prompt pool changes over time)
 - LinkedIn robots.txt, fetched 2026-10-02; LinkedIn's AEO guide (Mar 2026)

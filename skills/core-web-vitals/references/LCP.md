@@ -12,7 +12,7 @@ Largest Contentful Paint (LCP) measures when the largest content element in the 
 
 ## LCP timeline
 
-```
+```text
 [  Server Response  ][  Resource Load  ][  Render  ]
        TTFB              Download         Paint
        └─────────────────────────────────────┘

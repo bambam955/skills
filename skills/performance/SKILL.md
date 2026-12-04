@@ -231,7 +231,7 @@ body {
 ## Caching strategy
 
 ### Cache-Control headers
-```
+```text
 # HTML (short or no cache)
 Cache-Control: no-cache, must-revalidate
 

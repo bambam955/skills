@@ -195,7 +195,7 @@ Default to one wildcard (`User-agent: *`) rule that allows agents, and add named
 
 ### The Three Pillars
 
-```
+```text
 1. Structure (make it extractable)
 2. Authority (make it citable)
 3. Presence (be where AI looks)

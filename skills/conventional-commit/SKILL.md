@@ -30,7 +30,7 @@ Branch naming should follow the pattern: `<type>/<short-description>` where type
 
 ## Format
 
-```
+```text
 <type>(<scope>): <subject>
 
 <body>
@@ -85,7 +85,7 @@ The commit contains the following structural elements, to communicate intent to 
 
 ### Simple fix
 
-```
+```text
 fix(api): handle null response in user endpoint
 
 The user API could return null for deleted accounts, causing a crash
@@ -94,7 +94,7 @@ in the dashboard. Add null check before accessing user properties.
 
 ### Feature with scope
 
-```
+```text
 feat(alerts): add Slack thread replies for alert updates
 
 When an alert is updated or resolved, post a reply to the original
@@ -104,7 +104,7 @@ notifications grouped together.
 
 ### Refactor
 
-```
+```text
 refactor: extract common validation logic to shared module
 
 Move duplicate validation code from three endpoints into a shared
@@ -113,7 +113,7 @@ validator class. No behavior change.
 
 ### Breaking change
 
-```
+```text
 feat(api)!: remove deprecated v1 endpoints
 
 Remove all v1 API endpoints that were deprecated in version 23.1.
@@ -124,7 +124,7 @@ BREAKING CHANGE: v1 endpoints no longer available
 
 ## Revert Format
 
-```
+```text
 revert: feat(api): add new endpoint
 
 This reverts commit abc123def456.
