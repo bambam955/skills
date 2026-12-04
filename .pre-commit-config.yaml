@@ -37,4 +37,4 @@ repos:
     hooks:
       - id: markdownlint-cli2
         name: markdownlint
-        stages: [commit-msg]
+        stages: [pre-commit]
