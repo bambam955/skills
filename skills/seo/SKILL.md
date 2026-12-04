@@ -37,6 +37,7 @@ If live tools are unavailable, use category-specific Lighthouse CLI output plus 
 ### Crawlability
 
 **robots.txt:**
+
 ```text
 # /robots.txt
 User-agent: *
@@ -54,6 +55,7 @@ Sitemap: https://example.com/sitemap.xml
 ```
 
 **Meta robots:**
+
 ```html
 <!-- Default: indexable, followable -->
 <meta name="robots" content="index, follow">
@@ -69,6 +71,7 @@ Sitemap: https://example.com/sitemap.xml
 ```
 
 **Canonical URLs:**
+
 ```html
 <!-- Prevent duplicate content issues -->
 <link rel="canonical" href="https://example.com/page">
@@ -102,6 +105,7 @@ Sitemap: https://example.com/sitemap.xml
 ```
 
 **Sitemap best practices:**
+
 - Maximum 50,000 URLs or 50MB per sitemap
 - Use sitemap index for larger sites
 - Include only canonical, indexable URLs
@@ -121,6 +125,7 @@ https://example.com/products/item/category/subcategory/blue-widget-2024-sale-dis
 ```
 
 **URL guidelines:**
+
 - Use hyphens, not underscores
 - Lowercase only
 - Keep short (< 75 characters)
@@ -139,6 +144,7 @@ https://example.com/products/item/category/subcategory/blue-widget-2024-sale-dis
 ```
 
 **Security headers for SEO trust signals:**
+
 ```text
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 X-Content-Type-Options: nosniff
@@ -161,6 +167,7 @@ X-Frame-Options: DENY
 ```
 
 **Title tag guidelines:**
+
 - Use 50–60 characters only as a rough linting proxy, not a pass/fail limit. Google truncates title links to fit the rendered device width, so preview width when tooling supports it.
 - Describe the page topic naturally near the beginning
 - Unique for every page
@@ -180,6 +187,7 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 ```
 
 **Meta description guidelines:**
+
 - Use roughly 150–160 characters only as a linting proxy. Snippets are query- and device-dependent, and Google may select page content instead of the meta description.
 - Use the page topic naturally
 - Compelling call-to-action
@@ -204,6 +212,7 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 ```
 
 **Heading guidelines:**
+
 - Make the primary page heading descriptive and the hierarchy unambiguous; do not fail a page solely because valid HTML contains more than one `<h1>`
 - Logical hierarchy (don't skip levels)
 - Include keywords naturally
@@ -224,6 +233,7 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 ```
 
 **Image guidelines:**
+
 - Descriptive filenames with keywords
 - Alt text describes the image content
 - Compressed and properly sized
@@ -243,6 +253,7 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 ```
 
 **Linking guidelines:**
+
 - Descriptive anchor text with keywords
 - Link to relevant internal pages
 - Reasonable number of links per page
@@ -255,17 +266,17 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 
 Read [the structured data reference](references/STRUCTURED-DATA.md) when the user requests schema markup or an audit surfaces a structured-data issue. It contains Organization, Article, Product, FAQ, and Breadcrumb examples plus validation links.
 
-* **Describe visible, accurate content.** Do not add a type or claim solely to obtain a rich result.
-* **Use the most specific applicable type.** Keep identifiers and absolute URLs stable across renders.
-* **Validate rendered output.** Passing syntax does not guarantee search-engine eligibility or display.
+- **Describe visible, accurate content.** Do not add a type or claim solely to obtain a rich result.
+- **Use the most specific applicable type.** Keep identifiers and absolute URLs stable across renders.
+- **Validate rendered output.** Passing syntax does not guarantee search-engine eligibility or display.
 
 ## Agentic browsing and AI discoverability
 
 Keep these concepts separate:
 
-* **Lighthouse Agentic Browsing** measures technical signals that help an assistant understand and interact with the rendered page. Current checks include the agent-facing accessibility tree, optional `llms.txt`, and WebMCP registrations, schemas, and form coverage when present.
-* **Search indexing and ranking** depend on search-engine systems and cannot be inferred from the Agentic Browsing score.
-* **AI ingestion or citation** is product-specific. A technically browsable page or valid `llms.txt` file does not prove that an AI product will ingest, rank, or cite it.
+- **Lighthouse Agentic Browsing** measures technical signals that help an assistant understand and interact with the rendered page. Current checks include the agent-facing accessibility tree, optional `llms.txt`, and WebMCP registrations, schemas, and form coverage when present.
+- **Search indexing and ranking** depend on search-engine systems and cannot be inferred from the Agentic Browsing score.
+- **AI ingestion or citation** is product-specific. A technically browsable page or valid `llms.txt` file does not prove that an AI product will ingest, rank, or cite it.
 
 Prioritize semantic HTML, descriptive labels, crawlable content, accurate metadata, and clear page structure because they benefit people, search engines, and agents. Add WebMCP tools only when the application has useful actions to expose and the user wants that integration; validate tool names, descriptions, schemas, and form annotations with Lighthouse.
 
@@ -360,6 +371,7 @@ body {
 ## SEO audit checklist
 
 ### Critical
+
 - [ ] HTTPS enabled
 - [ ] robots.txt allows crawling
 - [ ] No `noindex` on important pages
@@ -367,6 +379,7 @@ body {
 - [ ] Primary page heading is descriptive and the hierarchy is logical
 
 ### High priority
+
 - [ ] Meta descriptions present
 - [ ] Sitemap submitted
 - [ ] Canonical URLs set
@@ -374,6 +387,7 @@ body {
 - [ ] Core Web Vitals passing
 
 ### Medium priority
+
 - [ ] Structured data implemented
 - [ ] Internal linking strategy
 - [ ] Image alt text
@@ -382,6 +396,7 @@ body {
 - [ ] Agentic Browsing failures reviewed when agent access matters
 
 ### Ongoing
+
 - [ ] Fix crawl errors in Search Console
 - [ ] Update sitemap when content changes
 - [ ] Monitor ranking changes

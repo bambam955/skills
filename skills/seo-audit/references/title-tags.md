@@ -5,6 +5,7 @@ How to write and audit titles for both rankings and clicks. The title is the str
 ## Start from the results page
 
 Search the page's target query before writing. The titles already ranking tell you three things:
+
 - **The format Google rewards** for this query: lists, guides, tools, product pages, comparisons.
 - **The words searchers expect to see**: modifiers like "best," "free," "template," "vs," a year, a number.
 - **The gap**: what every title promises, and what none of them do.
@@ -50,6 +51,7 @@ Only use "free," a year, or a number when the page delivers on it. A "2026" titl
 ## Google rewrites titles
 
 Google replaces the title tag with its own text in a meaningful share of results, usually taking it from the H1 or anchor text. It does this most often when a title is:
+
 - Much longer than the display width
 - Stuffed with keywords or repeated boilerplate ("| Brand | Brand Blog | Home")
 - Out of line with the page's H1 or content
@@ -60,6 +62,7 @@ If Search Console or a live search shows a different title than the one you wrot
 ## Fixing low click-through
 
 A page in the top five with a click-through rate well below other pages at the same position has a title or description problem, not a content problem. Compare it to the results around it and rewrite to:
+
 - State the specific outcome or answer, not the topic
 - Add the qualifier the searcher is filtering for (audience, platform, price, format)
 - Remove words that add length without meaning ("Ultimate," "Complete Guide to the Many...")

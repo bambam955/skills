@@ -108,12 +108,12 @@ For production attribution, prefer the `web-vitals/attribution` build. Its `onIN
 
 ## Verification checklist
 
-- [ ] Reproduce the important interaction on a representative device or CPU profile
-- [ ] Identify the dominant input, processing, or presentation phase
-- [ ] Confirm which first- or third-party task owns the delay
-- [ ] Provide visible feedback before deferred work where appropriate
-- [ ] Re-run the same interaction and conditions after the fix
-- [ ] Wait for new first-party RUM or CrUX visits before claiming field improvement
+* [ ] Reproduce the important interaction on a representative device or CPU profile
+* [ ] Identify the dominant input, processing, or presentation phase
+* [ ] Confirm which first- or third-party task owns the delay
+* [ ] Provide visible feedback before deferred work where appropriate
+* [ ] Re-run the same interaction and conditions after the fix
+* [ ] Wait for new first-party RUM or CrUX visits before claiming field improvement
 
 ## Sources
 

@@ -147,6 +147,7 @@ Use the type that matches the page's visible content and current search-feature 
 ## Validation
 
 Test structured data at:
+
 - [Google Rich Results Test](https://search.google.com/test/rich-results)
 - [Schema.org Validator](https://validator.schema.org/)
 

@@ -4,21 +4,7 @@ MD013: false
 MD033: false
 # MD041/first-line-heading: allow front matter and documents that start with other content.
 MD041: false
-# MD004/ul-style: allow source skills to use either dash or asterisk list markers.
-MD004: false
-# MD012/no-multiple-blanks: preserve intentional blank lines in source material.
-MD012: false
-# MD022/blanks-around-headings: preserve source heading spacing without mass reformatting.
-MD022: false
-# MD029/ol-prefix: preserve authored ordered-list numbering, including excerpts.
-MD029: false
-# MD031/blanks-around-fences: preserve source spacing around fenced examples.
-MD031: false
-# MD032/blanks-around-lists: preserve source spacing around lists.
-MD032: false
 # MD036/no-emphasis-as-heading: allow bold labels used as lightweight section labels.
 MD036: false
-# MD058/blanks-around-tables: preserve source spacing around tables.
-MD058: false
 # MD060/table-column-style: allow compact and aligned table styles from source skills.
 MD060: false

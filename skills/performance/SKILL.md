@@ -38,6 +38,7 @@ Budgets must reflect the product's target devices, networks, page types, and use
 ## Critical rendering path
 
 ### Server response
+
 * **TTFB < 800ms.** Time to First Byte should be fast. Use CDN, caching, and efficient backends.
 * **Enable compression.** Gzip or Brotli for text assets. Brotli preferred (15-20% smaller).
 * **HTTP/2 or HTTP/3.** Multiplexing reduces connection overhead.
@@ -47,6 +48,7 @@ Budgets must reflect the product's target devices, networks, page types, and use
 ### Resource loading
 
 **Preconnect to required origins:**
+
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://cdn.example.com" crossorigin>
@@ -65,6 +67,7 @@ Preload only resources whose late discovery is visible in the trace. Each preloa
 ```
 
 **Prerender likely-next navigations** with the [Speculation Rules API](https://developer.chrome.com/docs/web-platform/prerender-pages):
+
 ```html
 <script type="speculationrules">
 {
@@ -75,9 +78,11 @@ Preload only resources whose late discovery is visible in the trace. Each preloa
 }
 </script>
 ```
+
 `moderate` waits for a stronger intent signal than eager modes. Measure prediction hit rate, transferred bytes, and server cost; a wrong prerender is roughly an unused navigation. See [core-web-vitals → LCP](../core-web-vitals/SKILL.md#lcp-largest-contentful-paint) for the tradeoffs and the `prerenderingchange` gating needed for analytics.
 
 **Defer non-critical CSS:**
+
 ```html
 <!-- Critical CSS inlined -->
 <style>/* Above-fold styles */</style>
@@ -90,6 +95,7 @@ Preload only resources whose late discovery is visible in the trace. Each preloa
 ### JavaScript optimization
 
 **Defer non-essential scripts:**
+
 ```html
 <!-- Parser-blocking (avoid) -->
 <script src="/critical.js"></script>
@@ -105,6 +111,7 @@ Preload only resources whose late discovery is visible in the trace. Each preloa
 ```
 
 **Code splitting patterns:**
+
 ```javascript
 // Route-based splitting
 const Dashboard = lazy(() => import('./Dashboard'));
@@ -119,6 +126,7 @@ if (user.isPremium) {
 ```
 
 **Tree shaking best practices:**
+
 ```javascript
 // ❌ Imports entire library
 import _ from 'lodash';
@@ -132,6 +140,7 @@ debounce(fn, 300);
 ## Image optimization
 
 ### Format selection
+
 | Format | Use case | Browser support |
 |--------|----------|-----------------|
 | AVIF | Photos, best compression | 92%+ |
@@ -140,6 +149,7 @@ debounce(fn, 300);
 | SVG | Icons, logos, illustrations | Universal |
 
 ### Responsive images
+
 ```html
 <picture>
   <!-- AVIF for modern browsers -->
@@ -174,6 +184,7 @@ debounce(fn, 300);
 ```
 
 ### LCP image priority
+
 ```html
 <!-- Above-fold LCP image: eager loading, high priority -->
 <img
@@ -194,6 +205,7 @@ debounce(fn, 300);
 ## Font optimization
 
 ### Loading strategy
+
 ```css
 /* System font stack as fallback */
 body {
@@ -213,11 +225,13 @@ body {
 ```
 
 ### Preloading critical fonts
+
 ```html
 <link rel="preload" href="/fonts/heading.woff2" as="font" type="font/woff2" crossorigin>
 ```
 
 ### Variable fonts
+
 ```css
 /* One file instead of multiple weights */
 @font-face {
@@ -231,6 +245,7 @@ body {
 ## Caching strategy
 
 ### Cache-Control headers
+
 ```text
 # HTML (short or no cache)
 Cache-Control: no-cache, must-revalidate
@@ -246,6 +261,7 @@ Cache-Control: private, max-age=0, must-revalidate
 ```
 
 ### Service worker caching
+
 ```javascript
 // Cache-first for static assets
 self.addEventListener('fetch', (event) => {
@@ -268,6 +284,7 @@ self.addEventListener('fetch', (event) => {
 ## Runtime performance
 
 ### Avoid layout thrashing
+
 ```javascript
 // ❌ Forces multiple reflows
 elements.forEach(el => {
@@ -283,6 +300,7 @@ elements.forEach((el, i) => {
 ```
 
 ### Debounce expensive operations
+
 ```javascript
 function debounce(fn, delay) {
   let timeout;
@@ -297,6 +315,7 @@ window.addEventListener('scroll', debounce(handleScroll, 100));
 ```
 
 ### Use requestAnimationFrame
+
 ```javascript
 // ❌ May cause jank
 setInterval(animate, 16);
@@ -310,6 +329,7 @@ requestAnimationFrame(animate);
 ```
 
 ### Virtualize long lists
+
 ```javascript
 // For lists > 100 items, render only visible items
 // Use libraries like react-window, vue-virtual-scroller, or native CSS:
@@ -324,6 +344,7 @@ requestAnimationFrame(animate);
 The [View Transitions API](https://developer.chrome.com/docs/web-platform/view-transitions) lets the browser cross-fade (or custom-animate) between two DOM states using a single GPU-composited snapshot — no double-render, no layout thrash, and the snapshot doesn't count toward CLS.
 
 **Same-document (SPA-style) — Baseline 2026:**
+
 ```javascript
 // Wrap the DOM mutation that swaps the view
 function navigate(newView) {
@@ -333,11 +354,14 @@ function navigate(newView) {
 ```
 
 **Cross-document (MPA-style) — Chromium-stable, progressive enhancement elsewhere:**
+
 ```css
 /* On both source and destination pages */
 @view-transition { navigation: auto; }
 ```
+
 That's the entire integration — same-origin navigations now fade automatically. To opt specific elements into shared-element transitions (e.g. a thumbnail expanding into a hero), give them a matching `view-transition-name`:
+
 ```css
 .product-thumb[data-id="42"], .product-hero { view-transition-name: product-42; }
 ```
@@ -347,6 +371,7 @@ Pair this with Speculation Rules (above) for instant + animated navigations.
 ## Third-party scripts
 
 ### Load strategies
+
 ```javascript
 // ❌ Blocks main thread
 <script src="https://analytics.example.com/script.js"></script>
@@ -371,6 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
 ```
 
 ### Facade pattern
+
 ```html
 <!-- Show static placeholder until interaction -->
 <div class="youtube-facade"

@@ -37,6 +37,7 @@ Google measures at the **75th percentile** — 75% of page visits must meet "Goo
 ## LCP: Largest Contentful Paint
 
 LCP measures when the largest visible content element renders. Usually this is:
+
 - Hero image or video
 - Large text block
 - Background image
@@ -45,11 +46,13 @@ LCP measures when the largest visible content element renders. Usually this is:
 ### Common LCP issues
 
 **1. Slow server response (TTFB > 800ms)**
+
 ```text
 Fix: CDN, caching, optimized backend, edge rendering
 ```
 
 **2. Render-blocking resources**
+
 ```html
 <!-- ❌ Blocks rendering -->
 <link rel="stylesheet" href="/all-styles.css">
@@ -61,6 +64,7 @@ Fix: CDN, caching, optimized backend, edge rendering
 ```
 
 **3. Slow resource load times**
+
 ```html
 <!-- ❌ LCP image is discovered only after a stylesheet loads -->
 <div class="hero"></div>
@@ -73,6 +77,7 @@ Fix: CDN, caching, optimized backend, edge rendering
 Prefer a discoverable `<img>` with `fetchpriority="high"`. Add the preload only when the trace shows that the resource would otherwise be discovered late; duplicate or speculative preloads can compete for bandwidth.
 
 **4. Client-side rendering delays**
+
 ```javascript
 // ❌ Content loads after JavaScript
 useEffect(() => {
@@ -114,6 +119,7 @@ Current Chrome behavior is specific enough to guide the choice:
 Start conservatively and measure prediction hit rate, transferred bytes, server load, and navigation improvement before expanding the rules. Recheck [Chrome's maintained eagerness documentation](https://developer.chrome.com/docs/web-platform/prerender-pages#eagerness) before hardcoding timing-sensitive behavior.
 
 Caveats:
+
 - **Bandwidth/CPU cost.** Each prerender is roughly a full page load. Scope `where` carefully (`href_matches` patterns, exclude logout/checkout) and avoid `immediate` outside small sites.
 - **Side effects fire early.** Analytics, ads, and any code that runs on load will fire when the prerender starts, not when the user navigates. Gate side effects on the [`prerenderingchange` event](https://developer.chrome.com/docs/web-platform/prerender-pages#detect_when_a_page_is_prerendered_or_used_for_a_full_navigation) or `document.prerendering`.
 - **Chromium-only.** Safari and Firefox ignore the script — it's a progressive enhancement, never a regression.
@@ -182,6 +188,7 @@ When adding or reviewing production collection, read [the first-party RUM refere
 ## Framework quick fixes
 
 ### Next.js
+
 ```jsx
 // LCP: Use next/image with priority
 import Image from 'next/image';
@@ -194,6 +201,7 @@ const HeavyComponent = dynamic(() => import('./Heavy'), { ssr: false });
 ```
 
 ### React
+
 ```jsx
 // LCP: Preload in head
 <link rel="preload" href="/hero.jpg" as="image" fetchpriority="high" />
@@ -206,6 +214,7 @@ startTransition(() => setExpensiveState(newValue));
 ```
 
 ### Vue/Nuxt
+
 ```vue
 <!-- LCP: Use nuxt/image with preload -->
 <NuxtImg src="/hero.jpg" preload loading="eager" />

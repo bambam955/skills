@@ -41,22 +41,26 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 Gather this context (ask if not provided):
 
 ### 1. Current AI Visibility
+
 - Do you know if your brand appears in AI-generated answers today?
 - Have you checked ChatGPT, Perplexity, or Google AI Overviews for your key queries?
 - What queries matter most to your business?
 
 ### 2. Content & Domain
+
 - What type of content do you produce? (Blog, docs, comparisons, product pages)
 - What's your domain authority / traditional SEO strength?
 - Do you have existing structured data (schema markup)?
 
 ### 3. Goals
+
 - Get cited as a source in AI answers?
 - Appear in Google AI Overviews for specific queries?
 - Compete with specific brands already getting cited?
 - Optimize existing content or create new AI-optimized content?
 
 ### 4. Competitive Landscape
+
 - Who are your top competitors in AI search results?
 - Are they being cited where you're not?
 - Do you have Wikipedia coverage or a presence on review sites?
@@ -85,6 +89,7 @@ Traditional SEO gets you ranked. AI SEO gets you **cited**.
 In traditional search, you need to rank on page 1. In AI search, a well-structured page can get cited even if it ranks on page 2 or 3 — AI systems select sources based on content quality, structure, and relevance, not just rank position. Strong organic rankings are still one of the best predictors of AI visibility, so treat structure as a layer on top of SEO, not a replacement.
 
 **Critical stats** (they drift; re-check before quoting to a client, and distrust vendor stats with no source or date):
+
 - AI Overviews appeared on ~48% of the queries BrightEdge tracks (BrightEdge, Feb 2026), and position-one desktop CTR fell ~58% when one was present (Ahrefs, Dec 2025 data). Both are sample-specific, so don't forecast a site's traffic loss from them
 - Adding statistics and citations raised visibility by roughly 30–40% in the original GEO study (Aggarwal et al., 2023)
 
@@ -96,6 +101,7 @@ This is important to read once before doing anything else.
 > "The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems."
 
 Google explicitly says:
+
 - **No special markup or files are required** for AI Overviews or AI Mode
 - **Don't chunk content for AI** — write for people, organize with normal headings and paragraphs
 - **Don't write separate content for AI** — that risks "scaled content abuse" spam policy
@@ -103,11 +109,13 @@ Google explicitly says:
 - **No AI-specific Search Console reporting** — use standard SEO metrics
 
 **Other AI engines (ChatGPT, Claude, Perplexity, Copilot) behave differently:**
+
 - They actively reward extractable structure — passages, FAQs, comparison tables, definition blocks
 - They parse `llms.txt`, structured pricing pages, and machine-readable files when present
 - They cite beyond top-ranked pages, including Reddit, Wikipedia, and review sites, in a mix that varies by engine
 
 **What this means for the work:**
+
 - The structural patterns in this skill (40–60 word answer blocks, FAQ schema, comparison tables) help **non-Google AI engines** materially. They also don't hurt Google — they're just normal good content organization.
 - For Google AI Overviews / AI Mode specifically: optimize for people and core Search, full stop. Strong E-E-A-T, original information, semantic HTML, clean indexability.
 - For ChatGPT/Claude/Perplexity: layer on the extractable structure + llms.txt + machine-readable files. When in doubt, write for people and organize for clarity; that satisfies both camps.
@@ -119,6 +127,7 @@ Google's AI features don't just answer the one query a user typed — they gener
 Google's own example: a user asking "how to fix lawns" triggers fan-out queries about herbicides, chemical-free removal, weed prevention, etc. The AI synthesizes across all of them.
 
 **Implications:**
+
 - Single-page-per-keyword targeting is less effective. Cover the **full topical cluster** so you're retrievable for the fan-out variants too.
 - Long-tail intent matters less than topical authority — Google's AI systems understand synonyms and semantic equivalence.
 - A page that comprehensively answers a parent topic (with sub-questions covered) will be retrieved more often than narrow per-query pages.
@@ -143,6 +152,7 @@ Test 10-20 of your most important queries across platforms:
 | [query 2] | Yes/No | Yes/No | Yes/No | Yes/No | [who] |
 
 **Query types to test**, spread across buyer awareness stages and written the way people actually type into a chat box:
+
 - Problem-aware: "How do I [problem your product solves]?"
 - Solution-aware: "What is [your product category]?" / "Best [category] for [use case]"
 - Product-aware: "[Your brand] vs [competitor]" / "Is [your brand] good for [use case]?"
@@ -153,6 +163,7 @@ Keep the list to prompts that would change revenue. A citation for a glossary qu
 ### Step 2: Analyze Citation Patterns
 
 When your competitors get cited and you don't, examine:
+
 - **Content structure** — Is their content more extractable?
 - **Authority signals** — Do they have more citations, stats, expert quotes?
 - **Freshness** — Is their content more recently updated?
@@ -206,6 +217,7 @@ Default to one wildcard (`User-agent: *`) rule that allows agents, and add named
 AI systems extract passages, not pages. Every key claim should work as a standalone statement.
 
 **Content block patterns:**
+
 - **Definition blocks** for "What is X?" queries
 - **Step-by-step blocks** for "How to X" queries
 - **Comparison tables** for "X vs Y" queries
@@ -216,6 +228,7 @@ AI systems extract passages, not pages. Every key claim should work as a standal
 For detailed templates for each block type, see [references/content-patterns.md](references/content-patterns.md).
 
 **Structural rules:**
+
 - Lead every section with a direct answer (don't bury it)
 - Keep key answer passages to 40-60 words (optimal for snippet extraction)
 - Use H2/H3 headings that match how people phrase queries
@@ -244,24 +257,28 @@ AI systems prefer sources they can trust. Build citation-worthiness.
 **Best combination:** Fluency + Statistics = maximum boost. Low-ranking sites benefit even more — up to 115% visibility increase with citations.
 
 **Statistics and data** (+37-40% citation boost)
+
 - Include specific numbers with sources
 - Cite original research, not summaries of research
 - Add dates to all statistics
 - Original data beats aggregated data
 
 **Expert attribution** (+25-30% citation boost)
+
 - Named authors with credentials
 - Expert quotes with titles and organizations
 - "According to [Source]" framing for claims
 - Author bios with relevant expertise
 
 **Freshness signals**
+
 - "Last updated: [date]" prominently displayed
 - Regular content refreshes (quarterly minimum for competitive topics)
 - Current year references and recent statistics
 - Remove or update outdated information
 
 **E-E-A-T alignment**
+
 - First-hand experience demonstrated
 - Specific, detailed information (not generic)
 - Transparent sourcing and methodology
@@ -272,6 +289,7 @@ AI systems prefer sources they can trust. Build citation-worthiness.
 AI systems cite your own site and the places that talk about you, in proportions that vary by engine and category. In one large dataset, company sites took about 57% of citations (ChatGPT 47%, Gemini 69%; Profound, July 2026), while shortlist recommendations lean on third-party consensus. Measure your category's citation mix before choosing channels; see [references/citations-vs-recommendations.md](references/citations-vs-recommendations.md).
 
 **Third-party surfaces to cover:**
+
 - Wikipedia (7.8% of ChatGPT citations in Profound's Aug 2024–Jun 2025 data)
 - Reddit (1.8% in the same data, then nearly wiped from ChatGPT by Aug 2026 retrieval changes; still retrieved elsewhere; see the volatility section in [references/agent-readiness.md](references/agent-readiness.md))
 - Industry publications and guest posts
@@ -282,6 +300,7 @@ AI systems cite your own site and the places that talk about you, in proportions
 - Quora answers
 
 **Actions:**
+
 - Ensure your Wikipedia page is accurate and current
 - Participate authentically in Reddit communities — but as one surface in a portfolio, never the whole strategy (citation mixes shift overnight with retrieval updates)
 - Get featured in industry roundups and comparison articles
@@ -324,12 +343,14 @@ Add these machine-readable files to your site root:
 ```
 
 **Why this matters now:**
+
 - AI agents increasingly compare products programmatically before a human ever visits your site
 - Opaque pricing gets filtered out of AI-mediated buying journeys
 - A simple markdown file is trivially parseable by any LLM — no rendering, no JavaScript, no login walls
 - Same principle as `robots.txt` (for crawlers), `llms.txt` (for AI context), and `AGENTS.md` (for agent capabilities)
 
 **Best practices:**
+
 - Use consistent units (monthly vs. annual, per-seat vs. flat)
 - Include specific limits and thresholds, not just feature names
 - List what's included at each tier, not just what's different
@@ -367,11 +388,13 @@ No well-documented study isolates a schema lift on AI citations, so treat schema
 Beyond AI search engines summarizing content, autonomous agents are starting to access sites directly — clicking, reading, comparing, even buying on behalf of users. Google's guide flags this as an emerging category to plan for.
 
 **How agents access your site:**
+
 - **Visual rendering** — they screenshot/read the page like a user would
 - **DOM inspection** — they parse the page's HTML structure
 - **Accessibility tree** — they rely on the same semantic information assistive tech uses (labels, roles, landmarks, headings)
 
 **What to do:**
+
 - **Render meaningful content without heavy JS gymnastics** — if the page is blank until 4 frameworks finish loading, agents see blank
 - **Semantic HTML** — use `<main>`, `<nav>`, `<article>`, `<button>`, proper heading hierarchy, `alt` text on images
 - **Clean accessibility tree** — every interactive element labelled; ARIA used correctly (or not at all when native HTML suffices)
@@ -383,6 +406,7 @@ Beyond AI search engines summarizing content, autonomous agents are starting to 
 Google references UCP as a forthcoming protocol that will give agents standardized hooks for commerce interactions (catalog discovery, pricing, checkout). Watch for adoption; for now, the structural recommendations above are the precursor.
 
 For ecom and local business specifically, Google highlights:
+
 - **Merchant Center feeds** + **Google Business Profile** for product/service visibility in AI Search
 - **Business Agent** for conversational customer engagement (where applicable)
 
@@ -427,6 +451,7 @@ Not all content is equally citable — and the format mix is **volatile**. The l
 ### DIY Monitoring (No Tools)
 
 Monthly manual check:
+
 1. Pick your top 20 queries
 2. Run each through ChatGPT, Perplexity, and Google
 3. Record: Are you cited? Who is? What page? Log it in a spreadsheet and track month-over-month
